@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เฉลยใบงานสังคมศึกษา ม.1 | กฎหมายคุ้มครองสิทธิของบุคคล</title>
+  <style>
+    :root {
+      --navy: #17324d;
+      --blue: #dcecf8;
+      --blue-strong: #236b9f;
+      --green: #1f7a4d;
+      --gray: #f4f6f8;
+      --border: #cbd5df;
+      --text: #1f2933;
+      --muted: #5f6b76;
+      --white: #ffffff;
+      --shadow: 0 8px 22px rgba(23, 50, 77, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Sarabun", "Noto Sans Thai", "Tahoma", sans-serif;
+      color: var(--text);
+      background: var(--gray);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 24px 16px 18px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 4vw, 2rem);
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 10px auto 0;
+      color: #e4edf5;
+      font-size: 1rem;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(23, 50, 77, 0.08);
+    }
+
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 10px 12px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+    }
+
+    .nav-inner a {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--navy);
+      background: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .nav-inner a:hover,
+    .nav-inner a:focus {
+      border-color: var(--blue-strong);
+      background: var(--blue);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 14px 72px;
+    }
+
+    section {
+      margin: 0 0 18px;
+      padding: 18px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 78px;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      align-items: start;
+      margin-bottom: 14px;
+    }
+
+    .page-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 54px;
+      min-height: 54px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 700;
+      line-height: 1.25;
+      text-align: center;
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--navy);
+      font-size: clamp(1.18rem, 3.5vw, 1.6rem);
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      color: var(--navy);
+      font-size: 1.1rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+
+    .instruction {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .label {
+      display: inline-block;
+      margin: 0 0 10px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--blue);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .answer-box {
+      margin-top: 10px;
+      padding: 16px 18px;
+      background: var(--white);
+      border: 2px solid var(--blue-strong);
+      border-radius: 8px;
+      font-size: 1.14rem;
+      line-height: 1.85;
+    }
+
+    .answer-box ol,
+    .answer-box ul {
+      margin: 0;
+      padding-left: 1.35em;
+    }
+
+    .answer-box p {
+      margin: 0;
+    }
+
+    .answer-box li + li {
+      margin-top: 4px;
+    }
+
+    .answer-group + .answer-group {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .wrong-note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-left: 4px solid var(--green);
+      background: #eef8f2;
+      border-radius: 8px;
+      color: #17472f;
+      font-size: 1rem;
+    }
+
+    .teacher-note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border: 1px solid #f0c36a;
+      border-left: 4px solid #b7791f;
+      background: #fff8e8;
+      border-radius: 8px;
+      color: #59420b;
+      font-size: 1rem;
+    }
+
+    .choices {
+      margin: 0 0 12px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: #f7fafc;
+      border: 1px solid var(--border);
+    }
+
+    .choices p {
+      margin: 0;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    button,
+    .top-button {
+      min-height: 42px;
+      border: 0;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .copy-btn {
+      background: var(--blue-strong);
+      color: var(--white);
+    }
+
+    .print-btn {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .top-button {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 11;
+      background: var(--green);
+      color: var(--white);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    button:hover,
+    button:focus,
+    .top-button:hover,
+    .top-button:focus {
+      filter: brightness(0.94);
+    }
+
+    footer {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 14px 30px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding-top: 20px;
+      }
+
+      .nav-inner {
+        flex-wrap: wrap;
+        overflow-x: visible;
+        justify-content: center;
+      }
+
+      .nav-inner a {
+        flex: 1 1 calc(25% - 8px);
+        min-width: 72px;
+        padding: 8px 6px;
+      }
+
+      main {
+        padding: 14px 10px 70px;
+      }
+
+      section {
+        padding: 14px;
+        scroll-margin-top: 130px;
+      }
+
+      .section-head {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .page-badge {
+        min-width: 48px;
+        min-height: 42px;
+      }
+
+      .answer-box {
+        font-size: 1.08rem;
+        padding: 14px;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 14pt;
+      }
+
+      header {
+        background: #ffffff;
+        color: #000000;
+        border-bottom: 1px solid #000000;
+      }
+
+      header p,
+      nav,
+      .controls,
+      .top-button,
+      footer {
+        display: none !important;
+      }
+
+      main {
+        max-width: none;
+        padding: 0;
+      }
+
+      section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #000000;
+        margin: 0 0 16px;
+      }
+
+      .page-badge {
+        background: #ffffff;
+        color: #000000;
+        border: 1px solid #000000;
+      }
+
+      .answer-box {
+        border: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <h1>เฉลยใบงานสังคมศึกษา ม.1<br>เรื่อง กฎหมายคุ้มครองสิทธิของบุคคล</h1>
+    <p>สำหรับให้นักเรียนเปิดดูจากโทรศัพท์มือถือและเขียนคำตอบลงในใบงานของตนเอง</p>
+  </header>
+
+  <nav aria-label="แถบนำทางไปยังหน้าเฉลย">
+    <div class="nav-inner">
+      <a href="#page1">หน้า 1</a>
+      <a href="#page2">หน้า 2</a>
+      <a href="#page3">หน้า 3</a>
+      <a href="#page4">หน้า 4</a>
+      <a href="#page5">หน้า 5</a>
+      <a href="#page6">หน้า 6</a>
+      <a href="#page7">หน้า 7</a>
+      <a href="#page8">หน้า 8</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="page1" aria-labelledby="title-page1">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>1</div>
+        <div>
+          <h2 id="title-page1">กฎหมายคุ้มครองสิทธิของบุคคล</h2>
+          <p class="instruction">หัวข้อ: ความสำคัญของกฎหมายคุ้มครองสิทธิของบุคคล</p>
+        </div>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <ol>
+          <li>คุ้มครองสิทธิและเสรีภาพของบุคคล</li>
+          <li>ป้องกันไม่ให้ผู้อื่นละเมิดสิทธิของเรา</li>
+          <li>ทำให้ทุกคนได้รับความเสมอภาคตามกฎหมาย</li>
+          <li>กำหนดหน้าที่ของรัฐและประชาชนอย่างชัดเจน</li>
+          <li>ช่วยให้สังคมมีความสงบเรียบร้อย</li>
+          <li>เป็นหลักในการเรียกร้องความเป็นธรรมเมื่อถูกละเมิดสิทธิ</li>
+          <li>ส่งเสริมให้ประชาชนเคารพสิทธิของผู้อื่น</li>
+        </ol>
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page1" onclick="copyAnswer('page1')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+
+    <section id="page2" aria-labelledby="title-page2">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>2</div>
+        <div>
+          <h2 id="title-page2">กฎหมายคุ้มครองสิทธิของบุคคลที่สำคัญ</h2>
+          <p class="instruction">คำชี้แจง: เขียนประเภทของเด็กที่พึงได้รับการสงเคราะห์และการคุ้มครองสวัสดิภาพ</p>
+        </div>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <div class="answer-group">
+          <h3>หัวข้อที่ 1: ประเภทของเด็กที่พึงได้รับการสงเคราะห์</h3>
+          <ol>
+            <li>เด็กเร่ร่อนหรือเด็กกำพร้า</li>
+            <li>เด็กที่ถูกทอดทิ้งหรือพลัดหลง</li>
+            <li>เด็กที่ผู้ปกครองไม่สามารถอุปการะเลี้ยงดูได้</li>
+            <li>เด็กที่ผู้ปกครองมีพฤติกรรมหรือประกอบอาชีพไม่เหมาะสม</li>
+            <li>เด็กที่ได้รับการเลี้ยงดูโดยมิชอบ ถูกใช้แสวงหาประโยชน์ หรือถูกทารุณกรรม</li>
+            <li>เด็กพิการ</li>
+            <li>เด็กที่อยู่ในสภาพยากลำบาก</li>
+            <li>เด็กที่จำต้องได้รับการสงเคราะห์ตามกฎกระทรวง</li>
+          </ol>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 2: ประเภทของเด็กที่พึงได้รับการคุ้มครองสวัสดิภาพ</h3>
+          <ol>
+            <li>เด็กที่ถูกทารุณกรรม</li>
+            <li>เด็กที่เสี่ยงต่อการกระทำผิด</li>
+            <li>เด็กที่อยู่ในสภาพที่จำต้องได้รับการคุ้มครองสวัสดิภาพตามกฎกระทรวง</li>
+          </ol>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page2" onclick="copyAnswer('page2')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+
+    <section id="page3" aria-labelledby="title-page3">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>3</div>
+        <div>
+          <h2 id="title-page3">กฎหมายการศึกษา</h2>
+          <p class="instruction">คำชี้แจง: เขียนความมุ่งหมาย หลักการ และรูปแบบของระบบการศึกษา</p>
+        </div>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <div class="answer-group">
+          <h3>หัวข้อที่ 1: ความมุ่งหมายและหลักการพระราชบัญญัติการศึกษาแห่งชาติ</h3>
+          <ol>
+            <li>พัฒนาคนไทยให้เป็นมนุษย์ที่สมบูรณ์ทั้งร่างกาย จิตใจ สติปัญญา ความรู้ และคุณธรรม</li>
+            <li>ให้ผู้เรียนมีจริยธรรมและวัฒนธรรมในการดำรงชีวิต</li>
+            <li>ส่งเสริมให้ผู้เรียนอยู่ร่วมกับผู้อื่นได้อย่างมีความสุข</li>
+            <li>จัดการศึกษาโดยยึดผู้เรียนเป็นสำคัญ และพัฒนาผู้เรียนตามศักยภาพ</li>
+          </ol>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 2: ระบบการศึกษา มี 3 รูปแบบ</h3>
+          <ol>
+            <li>การศึกษาในระบบ คือ การศึกษาที่กำหนดจุดมุ่งหมาย หลักสูตร ระยะเวลา และการวัดประเมินผลอย่างชัดเจน</li>
+            <li>การศึกษานอกระบบ คือ การศึกษาที่ยืดหยุ่นด้านรูปแบบ วิธีเรียน ระยะเวลา และการประเมินผล</li>
+            <li>การศึกษาตามอัธยาศัย คือ การเรียนรู้ด้วยตนเองตามความสนใจ จากประสบการณ์ สื่อ บุคคล และแหล่งเรียนรู้ต่าง ๆ</li>
+          </ol>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page3" onclick="copyAnswer('page3')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+
+    <section id="page4" aria-labelledby="title-page4">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>4</div>
+        <div>
+          <h2 id="title-page4">กฎหมายการศึกษา แบบถูก-ผิด</h2>
+          <p class="instruction">รูปแบบโจทย์: ทำเครื่องหมาย ✓ หน้าข้อความที่ถูก และ ✗ หน้าข้อความที่ผิด</p>
+        </div>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <ol>
+          <li>✓</li>
+          <li>✓</li>
+          <li>✗</li>
+          <li>✓</li>
+          <li>✗</li>
+          <li>✓</li>
+          <li>✗</li>
+          <li>✓</li>
+          <li>✓</li>
+          <li>✓</li>
+          <li>✗</li>
+          <li>✓</li>
+        </ol>
+        <div class="wrong-note">
+          <strong>คำอธิบายข้อที่ผิด</strong><br>
+          ข้อ 3 ผิด เพราะรัฐมีหน้าที่สนับสนุนการศึกษาสำหรับผู้พิการ<br>
+          ข้อ 5 ผิด เพราะการจัดการศึกษาควรยึดผู้เรียนเป็นสำคัญ<br>
+          ข้อ 7 ผิด เพราะการศึกษานอกระบบยังต้องมีการประเมินผลการเรียนรู้<br>
+          ข้อ 11 ผิด เพราะผู้ปกครองมีบทบาทสำคัญในการส่งเสริมการเรียนรู้ของผู้เรียน
+        </div>
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page4" onclick="copyAnswer('page4')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+
+    <section id="page5" aria-labelledby="title-page5">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>5</div>
+        <div>
+          <h2 id="title-page5">สิทธิและหน้าที่ทางการศึกษา</h2>
+          <p class="instruction">คำชี้แจง: เขียนสรุปคำตอบแต่ละหัวข้อให้กระชับและครบประเด็น</p>
+        </div>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <div class="answer-group">
+          <h3>หัวข้อที่ 1: ระบบการศึกษา</h3>
+          <p>ระบบการศึกษามี 3 รูปแบบ ได้แก่ การศึกษาในระบบ การศึกษานอกระบบ และการศึกษาตามอัธยาศัย เพื่อให้ประชาชนมีโอกาสเรียนรู้อย่างเหมาะสมกับตนเอง</p>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 2: หน้าที่ของภาครัฐในด้านการจัดการศึกษา</h3>
+          <p>ภาครัฐมีหน้าที่จัดการศึกษาขั้นพื้นฐานให้ประชาชนอย่างทั่วถึง มีคุณภาพ และเสมอภาค รวมทั้งสนับสนุนผู้พิการ ผู้ด้อยโอกาส และผู้มีความต้องการจำเป็นพิเศษ</p>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 3: หน้าที่ของบิดา มารดา หรือผู้ปกครองทางด้านจัดการศึกษา</h3>
+          <p>บิดา มารดา หรือผู้ปกครองมีหน้าที่ให้เด็กได้รับการศึกษาภาคบังคับ ส่งเสริมการเรียนรู้ ดูแลความประพฤติ และร่วมมือกับสถานศึกษา</p>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 4: สิทธิประโยชน์ทางการศึกษา</h3>
+          <p>ผู้เรียนมีสิทธิได้รับการศึกษาขั้นพื้นฐานอย่างเสมอภาค ได้รับสื่อ อุปกรณ์ และความช่วยเหลือที่เหมาะสม เพื่อพัฒนาความรู้ คุณธรรม และทักษะชีวิต</p>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 5: การศึกษามีความสำคัญต่อนักเรียน สังคม และประเทศชาติอย่างไร</h3>
+          <p>การศึกษาช่วยให้นักเรียนมีความรู้ คุณธรรม และทักษะในการดำรงชีวิต ทำให้สังคมมีพลเมืองดี เคารพกฎหมาย และช่วยพัฒนาประเทศชาติให้เจริญก้าวหน้า</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page5" onclick="copyAnswer('page5')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+
+    <section id="page6" aria-labelledby="title-page6">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>6</div>
+        <div>
+          <h2 id="title-page6">กฎหมายลิขสิทธิ์ แบบอธิบาย</h2>
+          <p class="instruction">คำชี้แจง: เขียนคำอธิบายสั้น ๆ ให้ตรงกับหัวข้อ</p>
+        </div>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <div class="answer-group">
+          <h3>หัวข้อที่ 1: งานอันมีลิขสิทธิ์ ได้แก่</h3>
+          <p>งานวรรณกรรม นาฏกรรม ศิลปกรรม ดนตรีกรรม โสตทัศนวัสดุ ภาพยนตร์ สิ่งบันทึกเสียง งานแพร่เสียงแพร่ภาพ และงานสร้างสรรค์อื่นในแผนกวรรณคดี วิทยาศาสตร์ หรือศิลปะ</p>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 2: การคุ้มครองลิขสิทธิ์ คือ</h3>
+          <p>การที่กฎหมายรับรองให้เจ้าของผลงานมีสิทธิแต่เพียงผู้เดียวในการทำซ้ำ ดัดแปลง เผยแพร่ หรืออนุญาตให้ผู้อื่นใช้ผลงานของตน</p>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 3: การละเมิดลิขสิทธิ์ คือ</h3>
+          <p>การนำผลงานของผู้อื่นไปทำซ้ำ ดัดแปลง เผยแพร่ หรือใช้ประโยชน์โดยไม่ได้รับอนุญาตจากเจ้าของลิขสิทธิ์</p>
+        </div>
+        <div class="answer-group">
+          <h3>หัวข้อที่ 4: บทกำหนดโทษการละเมิดลิขสิทธิ์</h3>
+          <p>ผู้ละเมิดลิขสิทธิ์อาจต้องรับโทษปรับ จำคุก หรือทั้งจำทั้งปรับ ตามลักษณะความผิดและบทบัญญัติของกฎหมาย</p>
+        </div>
+      </div>
+      <div class="teacher-note">
+        <strong>หมายเหตุสำหรับครู:</strong>
+        หากอ้างอิงข้อความตามใบงานเรื่องการกระทำผิดเพื่อการค้า ให้ใช้ข้อความว่า “จำคุกตั้งแต่สามเดือนถึงสองปี หรือปรับตั้งแต่ห้าหมื่นบาทถึงสี่แสนบาท หรือทั้งจำทั้งปรับ” โดยระบุว่าเป็นกรณีจำหน่ายหรือเผยแพร่งานละเมิดเพื่อหากำไรทางการค้า ไม่ใช่โทษของการละเมิดทุกกรณี
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page6" onclick="copyAnswer('page6')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+
+    <section id="page7" aria-labelledby="title-page7">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>7</div>
+        <div>
+          <h2 id="title-page7">กฎหมายลิขสิทธิ์ แบบเติมคำจากคำที่กำหนด</h2>
+          <p class="instruction">คำชี้แจง: เลือกคำที่กำหนดให้เติมลงในช่องว่างให้ถูกต้อง</p>
+        </div>
+      </div>
+      <div class="choices">
+        <p><strong>คำที่กำหนดในใบงาน:</strong> งานอันมีลิขสิทธิ์, การละเมิดลิขสิทธิ์, โทษการละเมิดลิขสิทธิ์, การคุ้มครองลิขสิทธิ์, ยื่นแจ้งข้อมูลลิขสิทธิ์ไม่ได้, กฎหมายลิขสิทธิ์</p>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <ol>
+          <li>กฎหมายลิขสิทธิ์</li>
+          <li>โทษการละเมิดลิขสิทธิ์</li>
+          <li>การคุ้มครองลิขสิทธิ์</li>
+          <li>งานอันมีลิขสิทธิ์</li>
+          <li>ยื่นแจ้งข้อมูลลิขสิทธิ์ไม่ได้</li>
+          <li>การละเมิดลิขสิทธิ์</li>
+        </ol>
+      </div>
+      <div class="teacher-note">
+        <strong>หมายเหตุสำหรับครู:</strong>
+        ข้อ 2 เป็นกรณีการกระทำผิดเพื่อการค้า จึงใช้ข้อความโทษตามที่ใบงานกำหนด ไม่ควรสรุปว่าเป็นโทษของการละเมิดลิขสิทธิ์ทุกกรณี
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page7" onclick="copyAnswer('page7')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+
+    <section id="page8" aria-labelledby="title-page8">
+      <div class="section-head">
+        <div class="page-badge">หน้า<br>8</div>
+        <div>
+          <h2 id="title-page8">กฎหมายลิขสิทธิ์ แบบจับคู่</h2>
+          <p class="instruction">คำชี้แจง: เขียนตัวอักษรหน้าคำตอบให้สัมพันธ์กับข้อความในใบงาน</p>
+        </div>
+      </div>
+      <div class="choices">
+        <p><strong>ตัวเลือก:</strong> ก. งานอันมีลิขสิทธิ์ | ข. การคุ้มครองลิขสิทธิ์ | ค. การละเมิดลิขสิทธิ์ | ง. บทกำหนดโทษการละเมิดลิขสิทธิ์</p>
+      </div>
+      <span class="label">เฉลยสำหรับเขียนตาม</span>
+      <div class="answer-box">
+        <ol>
+          <li>ก</li>
+          <li>ข</li>
+          <li>ค</li>
+          <li>ง</li>
+          <li>ก</li>
+          <li>ข</li>
+          <li>ค</li>
+          <li>ง</li>
+          <li>ค</li>
+          <li>ข</li>
+        </ol>
+      </div>
+      <div class="controls">
+        <button class="copy-btn" type="button" data-copy-target="page8" onclick="copyAnswer('page8')">คัดลอกเฉลยหน้านี้</button>
+        <button class="print-btn" type="button" onclick="window.print()">พิมพ์</button>
+      </div>
+    </section>
+  </main>
+
+  <button class="top-button" type="button" onclick="scrollToTop()">กลับด้านบน</button>
+
+  <footer>
+    เฉลยใบงานสังคมศึกษา ม.1 สำหรับใช้งานบน GitHub Pages
+  </footer>
+
+  <script>
+    // คัดลอกเฉพาะข้อความในกล่องเฉลยของแต่ละหน้า
+    function copyAnswer(sectionId) {
+      var section = document.getElementById(sectionId);
+      var answerBox = section ? section.querySelector(".answer-box") : null;
+      var button = document.querySelector('[data-copy-target="' + sectionId + '"]');
+
+      if (!answerBox || !button) {
+        return;
+      }
+
+      var text = answerBox.innerText.trim();
+      var originalText = button.innerText;
+
+      function showCopied() {
+        button.innerText = "คัดลอกแล้ว";
+        window.setTimeout(function () {
+          button.innerText = originalText;
+        }, 1800);
+      }
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(showCopied).catch(function () {
+          fallbackCopy(text, showCopied);
+        });
+      } else {
+        fallbackCopy(text, showCopied);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      var textArea = document.createElement("textarea");
+      textArea.value = text;
+      textArea.setAttribute("readonly", "");
+      textArea.style.position = "fixed";
+      textArea.style.left = "-9999px";
+      document.body.appendChild(textArea);
+      textArea.select();
+      document.execCommand("copy");
+      document.body.removeChild(textArea);
+      callback();
+    }
+
+    function scrollToTop() {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    }
+  </script>
+</body>
+</html>
